@@ -1,5 +1,5 @@
 # 💫 About Me:
-🌱 I’m currently learning Typescript, Nextjs<br>👨‍💻 All of my projects are available at https://personal-portfolio-eight-navy.vercel.app/<br>💬 Ask me about React, React Native, JavaScript, Nodejs,<br>⚡How to reach me shahmeerrabbani61@gmail.com
+🌱 I’m currently learning Typescript, Nextjs<br>👨‍💻 All of my projects are available at portfolio-six-indol-63.vercel.app/<br>💬 Ask me about React, React Native, JavaScript, Nodejs,<br>⚡How to reach me shahmeerrabbani61@gmail.com
 
 
 ## 🌐 Socials:
